@@ -1,0 +1,15 @@
+{
+  "name": "yt-transcript",
+  "version": "1.0.0",
+  "description": "CLI tool to fetch YouTube video transcripts and save them as Markdown files",
+  "main": "yt-transcript.mjs",
+  "scripts": {
+    "transcript": "node yt-transcript.mjs"
+  },
+  "keywords": ["youtube", "transcript", "markdown", "cli"],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "youtube-transcript": "^1.3.0"
+  }
+}
